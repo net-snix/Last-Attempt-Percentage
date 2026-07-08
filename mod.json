@@ -1,14 +1,14 @@
 {
-	"geode": "4.8.0",
+	"geode": "5.7.1",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074",
-		"mac": "2.2074",
-		"ios": "2.2074"
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
 	},
 	"id": "snix.last_attempt_percentage",
 	"name": "Last Attempt %",
-	"version": "v1.1.1",
+	"version": "v1.1.2",
 	"developer": "Snix",
 	"description": "Displays your last attempt percentage in the corner of the screen during gameplay",
 	"links": {
