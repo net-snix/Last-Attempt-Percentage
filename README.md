@@ -28,7 +28,7 @@ geode build
 ```
 
 ## Development
-Built with [Geode SDK](https://geode-sdk.org/) v4.8.0
+Built with [Geode SDK](https://geode-sdk.org/) v5.7.1
 
 ## License
 This project is licensed under the MIT License.

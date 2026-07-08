@@ -1,3 +1,7 @@
+# 1.1.2
+- Updated for GD 2.2081 and Geode 5.7.1
+- Internal code cleanup
+
 # 1.1.1
 - Added links to mod-page
 
